@@ -1,0 +1,79 @@
+CubePlayer MP4 Manual
+Version: 0.2 Beta
+Author: Caollll (LYC)
+
+1. Getting the MP4
+Craft it with the MP4 recipe, then hold it in your hand and
+right-click to open the screen.
+
+2. Home screen
+There are six cards: Music, Books, Video, Dictionary,
+Pictures, Folders. Click a card to open it.
+The round button in the middle is Home. The bottom arrows
+flip pages. The top-right corner shows time and battery.
+
+3. Going back
+The "<" arrow always goes back to where you came from:
+Web -> Server -> Online -> Local -> Home.
+Reader returns to the book list, video returns to the video
+list, pictures return to the picture list.
+
+4. Music
+Use the "three lines" icon at the top right to switch between
+the player page and the playlist page. The playlist page has
+four sources: Local / Online / Server / Web.
+See "MP4 Music Guide (0.2 Beta)" in the same folder.
+
+5. Books
+1. Put .txt files into cubeplayer/books.
+2. Open the Books card to see your bookshelf.
+3. Click a book to read; use the arrows to turn pages.
+4. Type a page number in the box and press Enter to jump.
+5. The "Mark" button adds a bookmark; the Marks page lets you
+   view, jump to and delete bookmarks (click once to select,
+   click again to jump).
+6. Bookmarks are stored per book.
+
+6. Video
+1. Put .mp4 files (H.264) into cubeplayer/videos.
+2. Click a card to start playing.
+3. Controls: play/pause, seek bar, volume, rotate (90°),
+   fullscreen.
+4. In fullscreen, Esc only leaves fullscreen.
+5. The picture keeps its aspect ratio instead of stretching.
+
+7. Dictionary
+1. English to Chinese and Chinese to English.
+2. Type a word (English or Chinese) and press Enter.
+3. If a word is missing, click one of the similar words.
+4. To add entries, edit cubeplayer/dict/dict.txt, one entry per
+   line in the form "english Tab chinese".
+
+8. Pictures
+1. Put .png / .jpg files into cubeplayer/pictures.
+2. Click a card to view a picture.
+3. Use "◀ Prev / Next ▶" to switch.
+
+9. Folders
+The Folders card opens this mod's folders directly:
+Music, Video, Books, Dictionary, Pictures.
+
+10. Multiplayer
+When you play music on a server, nearby players hear the same
+music (synced by the server).
+
+11. Device ownership (important)
+1. Playback belongs to the device that started it.
+2. Dropping that MP3/MP4, putting it into a container or moving
+   it to another slot stops the music (and web playback) at once.
+3. Only one song plays at a time; starting on another device
+   switches to the new song.
+
+12. Troubleshooting
+- No sound: check the game volume and whether the device is
+  still in its slot.
+- No songs: make sure files are in cubeplayer/music.
+- Video will not play: it must be an H.264 MP4.
+- Web playback: install the MCEF mod and stay online.
+
+Version: 0.2 Beta

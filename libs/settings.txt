@@ -1,0 +1,283 @@
+﻿Compiled from "MCEFSettings.java"
+public class com.cinemamod.mcef.MCEFSettings {
+  private static final java.nio.file.Path PATH;
+
+  private static int deleteRetries;
+
+  private boolean skipDownload;
+
+  private java.lang.String downloadMirror;
+
+  private java.lang.String userAgent;
+
+  private boolean useCache;
+
+  public com.cinemamod.mcef.MCEFSettings();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #26                 // Field skipDownload:Z
+       9: aload_0
+      10: ldc           #28                 // String https://mcef-download.cinemamod.com
+      12: putfield      #30                 // Field downloadMirror:Ljava/lang/String;
+      15: aload_0
+      16: aconst_null
+      17: putfield      #32                 // Field userAgent:Ljava/lang/String;
+      20: aload_0
+      21: iconst_1
+      22: putfield      #34                 // Field useCache:Z
+      25: return
+
+  public boolean isSkipDownload();
+    Code:
+       0: aload_0
+       1: getfield      #26                 // Field skipDownload:Z
+       4: ireturn
+
+  public void setSkipDownload(boolean);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #26                 // Field skipDownload:Z
+       5: aload_0
+       6: invokevirtual #43                 // Method saveAsync:()V
+       9: return
+
+  public java.lang.String getDownloadMirror();
+    Code:
+       0: aload_0
+       1: getfield      #30                 // Field downloadMirror:Ljava/lang/String;
+       4: areturn
+
+  public void setDownloadMirror(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #30                 // Field downloadMirror:Ljava/lang/String;
+       5: aload_0
+       6: invokevirtual #43                 // Method saveAsync:()V
+       9: return
+
+  public java.lang.String getUserAgent();
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field userAgent:Ljava/lang/String;
+       4: areturn
+
+  public void setUserAgent(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #32                 // Field userAgent:Ljava/lang/String;
+       5: aload_0
+       6: invokevirtual #43                 // Method saveAsync:()V
+       9: return
+
+  public boolean isUsingCache();
+    Code:
+       0: aload_0
+       1: getfield      #34                 // Field useCache:Z
+       4: ireturn
+
+  public void setUseCache(boolean);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #34                 // Field useCache:Z
+       5: aload_0
+       6: invokevirtual #43                 // Method saveAsync:()V
+       9: return
+
+  public void saveAsync();
+    Code:
+       0: aload_0
+       1: invokedynamic #67,  0             // InvokeDynamic #0:run:(Lcom/cinemamod/mcef/MCEFSettings;)Ljava/lang/Runnable;
+       6: invokestatic  #73                 // Method java/util/concurrent/CompletableFuture.runAsync:(Ljava/lang/Runnable;)Ljava/util/concurrent/CompletableFuture;
+       9: pop
+      10: return
+
+  public void save() throws java.io.IOException;
+    Code:
+       0: getstatic     #80                 // Field PATH:Ljava/nio/file/Path;
+       3: invokeinterface #86,  1           // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+       8: astore_1
+       9: aload_1
+      10: invokevirtual #91                 // Method java/io/File.getParentFile:()Ljava/io/File;
+      13: invokevirtual #94                 // Method java/io/File.mkdirs:()Z
+      16: pop
+      17: aload_1
+      18: invokevirtual #97                 // Method java/io/File.exists:()Z
+      21: ifne          29
+      24: aload_1
+      25: invokevirtual #100                // Method java/io/File.createNewFile:()Z
+      28: pop
+      29: new           #102                // class java/util/Properties
+      32: dup
+      33: invokespecial #103                // Method java/util/Properties."<init>":()V
+      36: astore_2
+      37: aload_2
+      38: ldc           #105                // String skip-download
+      40: aload_0
+      41: getfield      #26                 // Field skipDownload:Z
+      44: invokestatic  #111                // Method java/lang/String.valueOf:(Z)Ljava/lang/String;
+      47: invokevirtual #115                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      50: pop
+      51: aload_2
+      52: ldc           #117                // String download-mirror
+      54: aload_0
+      55: getfield      #30                 // Field downloadMirror:Ljava/lang/String;
+      58: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      61: invokevirtual #115                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      64: pop
+      65: aload_2
+      66: ldc           #122                // String user-agent
+      68: aload_0
+      69: getfield      #32                 // Field userAgent:Ljava/lang/String;
+      72: invokestatic  #120                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      75: invokevirtual #115                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      78: pop
+      79: aload_2
+      80: ldc           #124                // String use-cache
+      82: aload_0
+      83: getfield      #34                 // Field useCache:Z
+      86: invokestatic  #111                // Method java/lang/String.valueOf:(Z)Ljava/lang/String;
+      89: invokevirtual #115                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      92: pop
+      93: new           #126                // class java/io/FileOutputStream
+      96: dup
+      97: aload_1
+      98: invokespecial #129                // Method java/io/FileOutputStream."<init>":(Ljava/io/File;)V
+     101: astore_3
+     102: aload_2
+     103: aload_3
+     104: aconst_null
+     105: invokevirtual #133                // Method java/util/Properties.store:(Ljava/io/OutputStream;Ljava/lang/String;)V
+     108: aload_3
+     109: invokevirtual #136                // Method java/io/FileOutputStream.close:()V
+     112: goto          136
+     115: astore        4
+     117: aload_3
+     118: invokevirtual #136                // Method java/io/FileOutputStream.close:()V
+     121: goto          133
+     124: astore        5
+     126: aload         4
+     128: aload         5
+     130: invokevirtual #140                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     133: aload         4
+     135: athrow
+     136: return
+    Exception table:
+       from    to  target type
+         102   108   115   Class java/lang/Throwable
+         117   121   124   Class java/lang/Throwable
+
+  public void load() throws java.io.IOException;
+    Code:
+       0: getstatic     #80                 // Field PATH:Ljava/nio/file/Path;
+       3: invokeinterface #86,  1           // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+       8: astore_1
+       9: aload_1
+      10: invokevirtual #97                 // Method java/io/File.exists:()Z
+      13: ifne          20
+      16: aload_0
+      17: invokevirtual #151                // Method save:()V
+      20: new           #102                // class java/util/Properties
+      23: dup
+      24: invokespecial #103                // Method java/util/Properties."<init>":()V
+      27: astore_2
+      28: new           #153                // class java/io/FileInputStream
+      31: dup
+      32: aload_1
+      33: invokespecial #154                // Method java/io/FileInputStream."<init>":(Ljava/io/File;)V
+      36: astore_3
+      37: aload_2
+      38: aload_3
+      39: invokevirtual #157                // Method java/util/Properties.load:(Ljava/io/InputStream;)V
+      42: aload_3
+      43: invokevirtual #158                // Method java/io/FileInputStream.close:()V
+      46: goto          70
+      49: astore        4
+      51: aload_3
+      52: invokevirtual #158                // Method java/io/FileInputStream.close:()V
+      55: goto          67
+      58: astore        5
+      60: aload         4
+      62: aload         5
+      64: invokevirtual #140                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+      67: aload         4
+      69: athrow
+      70: aload_0
+      71: aload_2
+      72: ldc           #105                // String skip-download
+      74: invokevirtual #162                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      77: invokestatic  #168                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+      80: putfield      #26                 // Field skipDownload:Z
+      83: aload_0
+      84: aload_2
+      85: ldc           #117                // String download-mirror
+      87: invokevirtual #162                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      90: putfield      #30                 // Field downloadMirror:Ljava/lang/String;
+      93: aload_0
+      94: aload_2
+      95: ldc           #122                // String user-agent
+      97: invokevirtual #162                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+     100: putfield      #32                 // Field userAgent:Ljava/lang/String;
+     103: aload_0
+     104: aload_2
+     105: ldc           #124                // String use-cache
+     107: invokevirtual #162                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+     110: invokestatic  #168                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+     113: putfield      #34                 // Field useCache:Z
+     116: goto          144
+     119: astore_3
+     120: getstatic     #170                // Field deleteRetries:I
+     123: dup
+     124: iconst_1
+     125: iadd
+     126: putstatic     #170                // Field deleteRetries:I
+     129: bipush        20
+     131: if_icmple     135
+     134: return
+     135: aload_1
+     136: invokevirtual #173                // Method java/io/File.delete:()Z
+     139: pop
+     140: aload_0
+     141: invokevirtual #151                // Method save:()V
+     144: return
+    Exception table:
+       from    to  target type
+          37    42    49   Class java/lang/Throwable
+          51    55    58   Class java/lang/Throwable
+          70   116   119   Class java/lang/Exception
+
+  private void lambda$saveAsync$0();
+    Code:
+       0: aload_0
+       1: invokevirtual #151                // Method save:()V
+       4: goto          12
+       7: astore_1
+       8: aload_1
+       9: invokevirtual #180                // Method java/io/IOException.printStackTrace:()V
+      12: return
+    Exception table:
+       from    to  target type
+           0     4     7   Class java/io/IOException
+
+  static {};
+    Code:
+       0: invokestatic  #188                // Method net/minecraft/client/Minecraft.m_91087_:()Lnet/minecraft/client/Minecraft;
+       3: getfield      #191                // Field net/minecraft/client/Minecraft.f_91069_:Ljava/io/File;
+       6: invokevirtual #195                // Method java/io/File.toPath:()Ljava/nio/file/Path;
+       9: ldc           #197                // String config
+      11: invokeinterface #201,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      16: ldc           #203                // String mcef
+      18: invokeinterface #201,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      23: ldc           #205                // String mcef.properties
+      25: invokeinterface #201,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      30: putstatic     #80                 // Field PATH:Ljava/nio/file/Path;
+      33: iconst_0
+      34: putstatic     #170                // Field deleteRetries:I
+      37: return
+}

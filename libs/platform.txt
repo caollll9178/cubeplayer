@@ -1,0 +1,226 @@
+﻿Compiled from "MCEFPlatform.java"
+public final class com.cinemamod.mcef.MCEFPlatform extends java.lang.Enum<com.cinemamod.mcef.MCEFPlatform> {
+  public static final com.cinemamod.mcef.MCEFPlatform LINUX_AMD64;
+
+  public static final com.cinemamod.mcef.MCEFPlatform LINUX_ARM64;
+
+  public static final com.cinemamod.mcef.MCEFPlatform WINDOWS_AMD64;
+
+  public static final com.cinemamod.mcef.MCEFPlatform WINDOWS_ARM64;
+
+  public static final com.cinemamod.mcef.MCEFPlatform MACOS_AMD64;
+
+  public static final com.cinemamod.mcef.MCEFPlatform MACOS_ARM64;
+
+  private static final com.cinemamod.mcef.MCEFPlatform[] $VALUES;
+
+  public static com.cinemamod.mcef.MCEFPlatform[] values();
+    Code:
+       0: getstatic     #24                 // Field $VALUES:[Lcom/cinemamod/mcef/MCEFPlatform;
+       3: invokevirtual #29                 // Method "[Lcom/cinemamod/mcef/MCEFPlatform;".clone:()Ljava/lang/Object;
+       6: checkcast     #25                 // class "[Lcom/cinemamod/mcef/MCEFPlatform;"
+       9: areturn
+
+  public static com.cinemamod.mcef.MCEFPlatform valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/cinemamod/mcef/MCEFPlatform
+       2: aload_0
+       3: invokestatic  #34                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/cinemamod/mcef/MCEFPlatform
+       9: areturn
+
+  private com.cinemamod.mcef.MCEFPlatform();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #41                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  public java.lang.String getNormalizedName();
+    Code:
+       0: aload_0
+       1: invokevirtual #46                 // Method name:()Ljava/lang/String;
+       4: getstatic     #52                 // Field java/util/Locale.US:Ljava/util/Locale;
+       7: invokevirtual #58                 // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+      10: areturn
+
+  public boolean isLinux();
+    Code:
+       0: aload_0
+       1: getstatic     #62                 // Field LINUX_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+       4: if_acmpeq     14
+       7: aload_0
+       8: getstatic     #64                 // Field LINUX_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      11: if_acmpne     18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: ireturn
+
+  public boolean isWindows();
+    Code:
+       0: aload_0
+       1: getstatic     #67                 // Field WINDOWS_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+       4: if_acmpeq     14
+       7: aload_0
+       8: getstatic     #69                 // Field WINDOWS_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      11: if_acmpne     18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: ireturn
+
+  public boolean isMacOS();
+    Code:
+       0: aload_0
+       1: getstatic     #72                 // Field MACOS_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+       4: if_acmpeq     14
+       7: aload_0
+       8: getstatic     #74                 // Field MACOS_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      11: if_acmpne     18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: ireturn
+
+  public static com.cinemamod.mcef.MCEFPlatform getPlatform();
+    Code:
+       0: ldc           #78                 // String os.name
+       2: invokestatic  #84                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+       5: getstatic     #52                 // Field java/util/Locale.US:Ljava/util/Locale;
+       8: invokevirtual #58                 // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+      11: astore_0
+      12: ldc           #86                 // String os.arch
+      14: invokestatic  #84                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      17: getstatic     #52                 // Field java/util/Locale.US:Ljava/util/Locale;
+      20: invokevirtual #58                 // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+      23: astore_1
+      24: aload_0
+      25: ldc           #88                 // String linux
+      27: invokevirtual #92                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      30: ifeq          59
+      33: aload_1
+      34: ldc           #94                 // String amd64
+      36: invokevirtual #98                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      39: ifeq          46
+      42: getstatic     #62                 // Field LINUX_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+      45: areturn
+      46: aload_1
+      47: ldc           #100                // String aarch64
+      49: invokevirtual #98                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      52: ifeq          129
+      55: getstatic     #64                 // Field LINUX_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      58: areturn
+      59: aload_0
+      60: ldc           #102                // String windows
+      62: invokevirtual #92                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      65: ifeq          94
+      68: aload_1
+      69: ldc           #94                 // String amd64
+      71: invokevirtual #98                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      74: ifeq          81
+      77: getstatic     #67                 // Field WINDOWS_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+      80: areturn
+      81: aload_1
+      82: ldc           #100                // String aarch64
+      84: invokevirtual #98                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      87: ifeq          129
+      90: getstatic     #69                 // Field WINDOWS_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      93: areturn
+      94: aload_0
+      95: ldc           #104                // String mac os x
+      97: invokevirtual #92                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     100: ifeq          129
+     103: aload_1
+     104: ldc           #106                // String x86_64
+     106: invokevirtual #98                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     109: ifeq          116
+     112: getstatic     #72                 // Field MACOS_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+     115: areturn
+     116: aload_1
+     117: ldc           #100                // String aarch64
+     119: invokevirtual #98                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     122: ifeq          129
+     125: getstatic     #74                 // Field MACOS_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+     128: areturn
+     129: new           #108                // class java/lang/RuntimeException
+     132: dup
+     133: aload_0
+     134: aload_1
+     135: invokedynamic #120,  0            // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     140: invokespecial #123                // Method java/lang/RuntimeException."<init>":(Ljava/lang/String;)V
+     143: athrow
+
+  private static com.cinemamod.mcef.MCEFPlatform[] $values();
+    Code:
+       0: bipush        6
+       2: anewarray     #2                  // class com/cinemamod/mcef/MCEFPlatform
+       5: dup
+       6: iconst_0
+       7: getstatic     #62                 // Field LINUX_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: getstatic     #64                 // Field LINUX_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      16: aastore
+      17: dup
+      18: iconst_2
+      19: getstatic     #67                 // Field WINDOWS_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+      22: aastore
+      23: dup
+      24: iconst_3
+      25: getstatic     #69                 // Field WINDOWS_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      28: aastore
+      29: dup
+      30: iconst_4
+      31: getstatic     #72                 // Field MACOS_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+      34: aastore
+      35: dup
+      36: iconst_5
+      37: getstatic     #74                 // Field MACOS_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      40: aastore
+      41: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class com/cinemamod/mcef/MCEFPlatform
+       3: dup
+       4: ldc           #128                // String LINUX_AMD64
+       6: iconst_0
+       7: invokespecial #129                // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #62                 // Field LINUX_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+      13: new           #2                  // class com/cinemamod/mcef/MCEFPlatform
+      16: dup
+      17: ldc           #130                // String LINUX_ARM64
+      19: iconst_1
+      20: invokespecial #129                // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #64                 // Field LINUX_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      26: new           #2                  // class com/cinemamod/mcef/MCEFPlatform
+      29: dup
+      30: ldc           #131                // String WINDOWS_AMD64
+      32: iconst_2
+      33: invokespecial #129                // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #67                 // Field WINDOWS_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+      39: new           #2                  // class com/cinemamod/mcef/MCEFPlatform
+      42: dup
+      43: ldc           #132                // String WINDOWS_ARM64
+      45: iconst_3
+      46: invokespecial #129                // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #69                 // Field WINDOWS_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      52: new           #2                  // class com/cinemamod/mcef/MCEFPlatform
+      55: dup
+      56: ldc           #133                // String MACOS_AMD64
+      58: iconst_4
+      59: invokespecial #129                // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #72                 // Field MACOS_AMD64:Lcom/cinemamod/mcef/MCEFPlatform;
+      65: new           #2                  // class com/cinemamod/mcef/MCEFPlatform
+      68: dup
+      69: ldc           #134                // String MACOS_ARM64
+      71: iconst_5
+      72: invokespecial #129                // Method "<init>":(Ljava/lang/String;I)V
+      75: putstatic     #74                 // Field MACOS_ARM64:Lcom/cinemamod/mcef/MCEFPlatform;
+      78: invokestatic  #136                // Method $values:()[Lcom/cinemamod/mcef/MCEFPlatform;
+      81: putstatic     #24                 // Field $VALUES:[Lcom/cinemamod/mcef/MCEFPlatform;
+      84: return
+}

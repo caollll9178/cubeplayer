@@ -1,0 +1,310 @@
+﻿Compiled from "ExampleScreen.java"
+public class com.cinemamod.mcef.example.ExampleScreen extends net.minecraft.client.gui.screens.Screen {
+  protected com.cinemamod.mcef.example.ExampleScreen(net.minecraft.network.chat.Component);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #24                 // Method net/minecraft/client/gui/screens/Screen."<init>":(Lnet/minecraft/network/chat/Component;)V
+       5: return
+
+  protected void m_7856_();
+    Code:
+       0: aload_0
+       1: invokespecial #32                 // Method net/minecraft/client/gui/screens/Screen.m_7856_:()V
+       4: aload_0
+       5: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+       8: ifnonnull     29
+      11: ldc           #36                 // String https://www.google.com
+      13: astore_1
+      14: iconst_1
+      15: istore_2
+      16: aload_0
+      17: aload_1
+      18: iload_2
+      19: invokestatic  #42                 // Method com/cinemamod/mcef/MCEF.createBrowser:(Ljava/lang/String;Z)Lcom/cinemamod/mcef/MCEFBrowser;
+      22: putfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+      25: aload_0
+      26: invokevirtual #45                 // Method resizeBrowser:()V
+      29: return
+
+  public void m_6574_(net.minecraft.client.Minecraft, int, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iload_3
+       4: invokespecial #97                 // Method net/minecraft/client/gui/screens/Screen.m_6574_:(Lnet/minecraft/client/Minecraft;II)V
+       7: aload_0
+       8: invokevirtual #45                 // Method resizeBrowser:()V
+      11: return
+
+  public void m_7379_();
+    Code:
+       0: aload_0
+       1: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+       4: invokevirtual #104                // Method com/cinemamod/mcef/MCEFBrowser.close:()V
+       7: aload_0
+       8: invokespecial #106                // Method net/minecraft/client/gui/screens/Screen.m_7379_:()V
+      11: return
+
+  public void m_88315_(net.minecraft.client.gui.GuiGraphics, int, int, float);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iload_3
+       4: fload         4
+       6: invokespecial #110                // Method net/minecraft/client/gui/screens/Screen.m_88315_:(Lnet/minecraft/client/gui/GuiGraphics;IIF)V
+       9: invokestatic  #115                // Method com/mojang/blaze3d/systems/RenderSystem.disableDepthTest:()V
+      12: invokedynamic #136,  0            // InvokeDynamic #0:get:()Ljava/util/function/Supplier;
+      17: invokestatic  #140                // Method com/mojang/blaze3d/systems/RenderSystem.setShader:(Ljava/util/function/Supplier;)V
+      20: iconst_0
+      21: aload_0
+      22: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+      25: invokevirtual #144                // Method com/cinemamod/mcef/MCEFBrowser.getRenderer:()Lcom/cinemamod/mcef/MCEFRenderer;
+      28: invokevirtual #150                // Method com/cinemamod/mcef/MCEFRenderer.getTextureID:()I
+      31: invokestatic  #153                // Method com/mojang/blaze3d/systems/RenderSystem.setShaderTexture:(II)V
+      34: invokestatic  #159                // Method com/mojang/blaze3d/vertex/Tesselator.m_85913_:()Lcom/mojang/blaze3d/vertex/Tesselator;
+      37: astore        5
+      39: aload         5
+      41: invokevirtual #163                // Method com/mojang/blaze3d/vertex/Tesselator.m_85915_:()Lcom/mojang/blaze3d/vertex/BufferBuilder;
+      44: astore        6
+      46: aload         6
+      48: getstatic     #167                // Field com/mojang/blaze3d/vertex/VertexFormat$Mode.QUADS:Lcom/mojang/blaze3d/vertex/VertexFormat$Mode;
+      51: getstatic     #173                // Field com/mojang/blaze3d/vertex/DefaultVertexFormat.f_85819_:Lcom/mojang/blaze3d/vertex/VertexFormat;
+      54: invokevirtual #179                // Method com/mojang/blaze3d/vertex/BufferBuilder.m_166779_:(Lcom/mojang/blaze3d/vertex/VertexFormat$Mode;Lcom/mojang/blaze3d/vertex/VertexFormat;)V
+      57: aload         6
+      59: ldc2_w        #52                 // double 20.0d
+      62: aload_0
+      63: getfield      #83                 // Field f_96544_:I
+      66: bipush        20
+      68: isub
+      69: i2d
+      70: dconst_0
+      71: invokevirtual #183                // Method com/mojang/blaze3d/vertex/BufferBuilder.m_5483_:(DDD)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+      74: fconst_0
+      75: fconst_1
+      76: invokeinterface #189,  3          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_7421_:(FF)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+      81: sipush        255
+      84: sipush        255
+      87: sipush        255
+      90: sipush        255
+      93: invokeinterface #193,  5          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_6122_:(IIII)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+      98: invokeinterface #196,  1          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_5752_:()V
+     103: aload         6
+     105: aload_0
+     106: getfield      #80                 // Field f_96543_:I
+     109: bipush        20
+     111: isub
+     112: i2d
+     113: aload_0
+     114: getfield      #83                 // Field f_96544_:I
+     117: bipush        20
+     119: isub
+     120: i2d
+     121: dconst_0
+     122: invokevirtual #183                // Method com/mojang/blaze3d/vertex/BufferBuilder.m_5483_:(DDD)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     125: fconst_1
+     126: fconst_1
+     127: invokeinterface #189,  3          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_7421_:(FF)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     132: sipush        255
+     135: sipush        255
+     138: sipush        255
+     141: sipush        255
+     144: invokeinterface #193,  5          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_6122_:(IIII)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     149: invokeinterface #196,  1          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_5752_:()V
+     154: aload         6
+     156: aload_0
+     157: getfield      #80                 // Field f_96543_:I
+     160: bipush        20
+     162: isub
+     163: i2d
+     164: ldc2_w        #52                 // double 20.0d
+     167: dconst_0
+     168: invokevirtual #183                // Method com/mojang/blaze3d/vertex/BufferBuilder.m_5483_:(DDD)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     171: fconst_1
+     172: fconst_0
+     173: invokeinterface #189,  3          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_7421_:(FF)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     178: sipush        255
+     181: sipush        255
+     184: sipush        255
+     187: sipush        255
+     190: invokeinterface #193,  5          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_6122_:(IIII)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     195: invokeinterface #196,  1          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_5752_:()V
+     200: aload         6
+     202: ldc2_w        #52                 // double 20.0d
+     205: ldc2_w        #52                 // double 20.0d
+     208: dconst_0
+     209: invokevirtual #183                // Method com/mojang/blaze3d/vertex/BufferBuilder.m_5483_:(DDD)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     212: fconst_0
+     213: fconst_0
+     214: invokeinterface #189,  3          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_7421_:(FF)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     219: sipush        255
+     222: sipush        255
+     225: sipush        255
+     228: sipush        255
+     231: invokeinterface #193,  5          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_6122_:(IIII)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     236: invokeinterface #196,  1          // InterfaceMethod com/mojang/blaze3d/vertex/VertexConsumer.m_5752_:()V
+     241: aload         5
+     243: invokevirtual #199                // Method com/mojang/blaze3d/vertex/Tesselator.m_85914_:()V
+     246: iconst_0
+     247: iconst_0
+     248: invokestatic  #153                // Method com/mojang/blaze3d/systems/RenderSystem.setShaderTexture:(II)V
+     251: invokestatic  #202                // Method com/mojang/blaze3d/systems/RenderSystem.enableDepthTest:()V
+     254: return
+
+  public boolean m_6375_(double, double, int);
+    Code:
+       0: aload_0
+       1: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+       4: aload_0
+       5: dload_1
+       6: invokevirtual #214                // Method mouseX:(D)I
+       9: aload_0
+      10: dload_3
+      11: invokevirtual #216                // Method mouseY:(D)I
+      14: iload         5
+      16: invokevirtual #220                // Method com/cinemamod/mcef/MCEFBrowser.sendMousePress:(III)V
+      19: aload_0
+      20: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+      23: iconst_1
+      24: invokevirtual #224                // Method com/cinemamod/mcef/MCEFBrowser.setFocus:(Z)V
+      27: aload_0
+      28: dload_1
+      29: dload_3
+      30: iload         5
+      32: invokespecial #226                // Method net/minecraft/client/gui/screens/Screen.m_6375_:(DDI)Z
+      35: ireturn
+
+  public boolean m_6348_(double, double, int);
+    Code:
+       0: aload_0
+       1: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+       4: aload_0
+       5: dload_1
+       6: invokevirtual #214                // Method mouseX:(D)I
+       9: aload_0
+      10: dload_3
+      11: invokevirtual #216                // Method mouseY:(D)I
+      14: iload         5
+      16: invokevirtual #231                // Method com/cinemamod/mcef/MCEFBrowser.sendMouseRelease:(III)V
+      19: aload_0
+      20: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+      23: iconst_1
+      24: invokevirtual #224                // Method com/cinemamod/mcef/MCEFBrowser.setFocus:(Z)V
+      27: aload_0
+      28: dload_1
+      29: dload_3
+      30: iload         5
+      32: invokespecial #233                // Method net/minecraft/client/gui/screens/Screen.m_6348_:(DDI)Z
+      35: ireturn
+
+  public void m_94757_(double, double);
+    Code:
+       0: aload_0
+       1: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+       4: aload_0
+       5: dload_1
+       6: invokevirtual #214                // Method mouseX:(D)I
+       9: aload_0
+      10: dload_3
+      11: invokevirtual #216                // Method mouseY:(D)I
+      14: invokevirtual #238                // Method com/cinemamod/mcef/MCEFBrowser.sendMouseMove:(II)V
+      17: aload_0
+      18: dload_1
+      19: dload_3
+      20: invokespecial #240                // Method net/minecraft/client/gui/screens/Screen.m_94757_:(DD)V
+      23: return
+
+  public boolean m_7979_(double, double, int, double, double);
+    Code:
+       0: aload_0
+       1: dload_1
+       2: dload_3
+       3: iload         5
+       5: dload         6
+       7: dload         8
+       9: invokespecial #244                // Method net/minecraft/client/gui/screens/Screen.m_7979_:(DDIDD)Z
+      12: ireturn
+
+  public boolean m_6050_(double, double, double);
+    Code:
+       0: aload_0
+       1: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+       4: aload_0
+       5: dload_1
+       6: invokevirtual #214                // Method mouseX:(D)I
+       9: aload_0
+      10: dload_3
+      11: invokevirtual #216                // Method mouseY:(D)I
+      14: dload         5
+      16: iconst_0
+      17: invokevirtual #252                // Method com/cinemamod/mcef/MCEFBrowser.sendMouseWheel:(IIDI)V
+      20: aload_0
+      21: dload_1
+      22: dload_3
+      23: dload         5
+      25: invokespecial #254                // Method net/minecraft/client/gui/screens/Screen.m_6050_:(DDD)Z
+      28: ireturn
+
+  public boolean m_7933_(int, int, int);
+    Code:
+       0: aload_0
+       1: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+       4: iload_1
+       5: iload_2
+       6: i2l
+       7: iload_3
+       8: invokevirtual #261                // Method com/cinemamod/mcef/MCEFBrowser.sendKeyPress:(IJI)V
+      11: aload_0
+      12: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+      15: iconst_1
+      16: invokevirtual #224                // Method com/cinemamod/mcef/MCEFBrowser.setFocus:(Z)V
+      19: aload_0
+      20: iload_1
+      21: iload_2
+      22: iload_3
+      23: invokespecial #263                // Method net/minecraft/client/gui/screens/Screen.m_7933_:(III)Z
+      26: ireturn
+
+  public boolean m_7920_(int, int, int);
+    Code:
+       0: aload_0
+       1: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+       4: iload_1
+       5: iload_2
+       6: i2l
+       7: iload_3
+       8: invokevirtual #270                // Method com/cinemamod/mcef/MCEFBrowser.sendKeyRelease:(IJI)V
+      11: aload_0
+      12: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+      15: iconst_1
+      16: invokevirtual #224                // Method com/cinemamod/mcef/MCEFBrowser.setFocus:(Z)V
+      19: aload_0
+      20: iload_1
+      21: iload_2
+      22: iload_3
+      23: invokespecial #272                // Method net/minecraft/client/gui/screens/Screen.m_7920_:(III)Z
+      26: ireturn
+
+  public boolean m_5534_(char, int);
+    Code:
+       0: iload_1
+       1: ifne          6
+       4: iconst_0
+       5: ireturn
+       6: aload_0
+       7: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+      10: iload_1
+      11: iload_2
+      12: invokevirtual #278                // Method com/cinemamod/mcef/MCEFBrowser.sendKeyTyped:(CI)V
+      15: aload_0
+      16: getfield      #34                 // Field browser:Lcom/cinemamod/mcef/MCEFBrowser;
+      19: iconst_1
+      20: invokevirtual #224                // Method com/cinemamod/mcef/MCEFBrowser.setFocus:(Z)V
+      23: aload_0
+      24: iload_1
+      25: iload_2
+      26: invokespecial #280                // Method net/minecraft/client/gui/screens/Screen.m_5534_:(CI)Z
+      29: ireturn
+}

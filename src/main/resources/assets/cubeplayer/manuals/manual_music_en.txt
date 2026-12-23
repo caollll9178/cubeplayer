@@ -1,0 +1,75 @@
+MP4 Music Guide
+Version: 0.2 Beta
+Author: Caollll (LYC)
+
+How to open
+Hold the MP4 and right-click -> Music -> click the "three lines"
+icon at the top right to open the playlist page.
+The playlist page has four sources: Local / Online / Server / Web.
+
+1. Local
+1. Put .mp3 files into cubeplayer/music.
+2. Click a song to play it.
+3. A same-name .lrc file in the same folder is used as lyrics.
+4. When the list is empty the screen shows where to put files.
+Notes:
+- Only the cubeplayer/music folder itself is scanned.
+- The lyrics file must share the song name, e.g. a.mp3 + a.lrc.
+
+2. Online
+1. Paste an mp3 direct link or an M3U playlist URL.
+2. Click "Add" to save it, then click the entry to play.
+3. The same address is not added twice.
+4. Online music streams while downloading; cache is kept in
+   cubeplayer/cache.
+5. Drag the progress bar to seek.
+Notes:
+- Only http(s) direct links are supported; links that require a
+  login or block hotlinking will not work.
+- A playlist is parsed up to 200 entries.
+- Click the trash icon on the right to remove an entry.
+
+3. Server
+For your own music server (Navidrome / Airsonic / Subsonic).
+1. Enter address (e.g. http://192.168.1.10:4533), username and
+   password, then click "Connect".
+2. Browse folders with "▸" and go back with "< Up".
+3. Click a song to play (the server must transcode to mp3).
+4. Use "Config" to change the server settings.
+Notes:
+- API access must be enabled for the account.
+- Only folders and mp3 files are listed.
+- Servers outside your LAN need a reachable port.
+
+4. Web (web player)
+1. Click the "Web" tab; the NetEase Cloud Music web player opens.
+2. Type another platform URL in the address bar, e.g.
+   music.163.com or y.qq.com, then click "Go" or press Enter.
+3. The page is shown inside the MP4 screen; click "Full" to zoom.
+4. Scan the QR code to log in, then play songs in the page.
+5. The "Lyr" switch shows the lyric subtitle at the top of the
+   game screen.
+6. Music keeps playing after you close the MP4 screen, until you
+   pause it in the page or the device leaves your inventory.
+Notes:
+- Requires the MCEF mod. The first launch downloads about 124MB
+  of Chromium runtime; please be patient.
+- Internet access is required; playability depends on the
+  platform's subscription / copyright rules.
+- Login data stays on your computer.
+- Web and local playback share one stream: only one song plays
+  at a time.
+
+5. Player page
+- Previous / play-pause / next
+- Draggable progress bar
+- Loop: in order / single / shuffle
+- "Lyr": lyric overlay switch (shown on the player page only)
+
+6. Device and stopping
+- Playback belongs to the device that started it.
+- Dropping the device, putting it into a container or moving it
+  to another slot stops music and web playback immediately.
+- Pick the device up again and press play to continue.
+
+Version: 0.2 Beta
