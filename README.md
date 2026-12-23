@@ -7,6 +7,8 @@ use it as a music player, e-book reader, video player, dictionary, picture viewe
 folder shortcut — and the MP4 can even open music platform web pages (NetEase Cloud
 Music, QQ Music, ...) so you can listen to your own playlists without downloading files.
 
+[中文说明](README.zh-CN.md)
+
 ## Features
 
 - **Music**: local mp3 files, online mp3/M3U links, self-hosted Subsonic libraries
